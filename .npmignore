@@ -1,5 +1,6 @@
 .git/
 .idea/
+.openidea/
 *.iml
 dist/test/
 dist/js/
